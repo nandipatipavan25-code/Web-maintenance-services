@@ -7,6 +7,7 @@ venv/
 
 # Temporary and backup files
 scratch/
+healing-hastha/
 *.backup*.html
 test_*.png
 test_*.html
